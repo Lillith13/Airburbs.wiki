@@ -1,5 +1,5 @@
 Is there any code logic or syntax that you're proud of? Is there any code that works, but you think could use improvement? Explain why.
-
+---
   - I'm super proud of the seed generator functions - as of the last testing everything works, some endpoints can be improved on by transitioning to an eager load. Some endpoints can also be improved by migrating some logic shared between them into a helper function or middleware for them to all reference. The seed generator logic for the random number gen function should be moved into another js file for the seeders to reference and tweaked to account for the different seeds using it. Is there any section of code that you think is particularly clean/maintainable?
 
 Was there anything you did to make the code DRYer?
